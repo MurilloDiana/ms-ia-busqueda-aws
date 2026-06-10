@@ -1,10 +1,5 @@
 import boto3
 
-# === Credenciales (las del usuario IAM de la Fase 1) ===
-AWS_ACCESS_KEY = 'AKIAZFXEWTK7JZQALCUK'        # tu Access Key ID
-AWS_SECRET_KEY = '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'       # tu Secret Access Key
-REGION = 'us-east-1'
-BUCKET = 'ms-ia-busqueda-temp'  # nombre único tuyo
 
 # Pasar credenciales explícitas a boto3
 dynamodb = boto3.client(
